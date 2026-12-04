@@ -12,6 +12,6 @@ public class Enemy : MonoBehaviour
         SpriteRenderer sr = GetComponent<SpriteRenderer>();
         if (sr) { sr.sprite = _enemyType.GetSprite(); }
 
-        transform.name = _enemyType.GetName();
+        transform.name = _enemyType.Name;
     }
 }

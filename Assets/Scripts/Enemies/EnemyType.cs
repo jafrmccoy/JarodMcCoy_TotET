@@ -10,7 +10,7 @@ public class EnemyType : ScriptableObject
     [SerializeField] private int _attackDamage;
     [SerializeField] private Sprite _sprite;
 
-    public string GetName() { return _name; }
+    public string Name => _name;
     public int GetHealth()
     {
         if (_parentType != null &&  _health == 0) return _parentType.GetHealth();
